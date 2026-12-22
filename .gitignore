@@ -1,0 +1,7 @@
+data/
+*.svs
+*.part
+__pycache__/
+.venv/
+strict/
+results/centroids.csv
