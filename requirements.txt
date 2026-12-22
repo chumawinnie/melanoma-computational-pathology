@@ -1,0 +1,7 @@
+matplotlib==3.10.8
+numpy==2.3.5
+openslide-bin==4.0.1.2
+openslide-python==1.4.7
+pillow==13.0.0
+scikit-image==0.26.0
+scipy==1.17.0
